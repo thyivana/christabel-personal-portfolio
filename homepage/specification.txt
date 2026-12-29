@@ -1,0 +1,39 @@
+HTML TAGS USED
+
+<header> - for the page header at the top of the website.
+<nav> - to organise the navigation links between pages more like a HTML grouping of links in one place.
+<a> - used links to connect the different pages of my portfolio together.
+<main> - to hold the main content of each page.
+<section> - to organise the different parts of the main content.
+<article> - groups individual cards containing related information.
+<span> - styles smaller pieces of text within other elements.
+<div> - to group content and make the layout easier to style.
+<h1> - for main headings on the pages more like a focus or what the page is about.
+<h2> and <h3> - organise seccondary headings.
+<p> - used paragraphs to introduce myself, elaborate, describe my interests and goals.
+<ul> and <li> - display lists of information.
+<button> - creates the Back To Top button.
+<img> - used images to make my portfolio more personal and visually pleasing.
+<footer> - used this at the bottom of all the pages to display my copyright information.
+
+CSS PROPERTIES USED
+
+color -  gives the texts it's color
+background - adds background color and styling to different sections.
+padding - creates space inside elements
+transform - creates movement and scaling effects
+transition - to make hover effects smoother.
+display - controls how elements are displayed.
+flex and grid - organise page layouts.
+border-radius - rounds the corners of elements.
+box-shadow - adds depth to cards and images, draws more attention to them.
+object-fit - controls how images fit inside their containers.
+:hover - applies styling when the user moves their pointer over an element.
+
+JAVASCRIPT
+
+I used Javascript to create a Back To Top button.
+
+BOOTSTRAP
+
+I included Bootstrap using it's CDN links alondside my own CSS.

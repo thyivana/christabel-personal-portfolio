@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>My Interests | Christabel Paul</title>
+
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?
+                                     family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,
+                                     wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+
+        <!--CSS stylesheet-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+              integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+              rel="stylesheet"
+              crossorigin="anonymous">
+        <link href="styles.css" rel="stylesheet">
+    </head>
+    <body>
+
+        <!--Navigation-->
+        <header class="navbar">
+            <a href="index.html" class="logo">Christabel Paul</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="interests.html" class="active">Interests</a>
+                <a href="goals.html">Goals &amp; Ambitions</a>
+            </nav>
+        </header>
+        <main>
+
+            <!--Introduction-->
+            <section class="interests-hero">
+                <p class="eyebrow">A LITTLE BIT OF EVERYTHING</p>
+                <h1>Beyond the <span>Screen.</span></h1>
+                <p>The things I love, the experiences I enjoy and the little interests that make me who I am.</p>
+            </section>
+
+            <!--Interest Cards-->
+            <section class="interests-grid">
+                <article class="interest-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1778146476147-5f8d4bd03c79?auto=format&fit=crop&w=900&q=80"
+                        alt="Laptop and phone displaying code">
+                    <div class="interest-content">
+                        <span>01 - LEARNING</span>
+                        <h2>Technology &amp; Learning</h2>
+                        <p>Exploring Computer Science, developing my coding skills, and discovering the possiblities
+                            of technology and how it can solve real-world problems.</p>
+                    </div>
+                </article>
+
+                <article class="interest-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1742867114109-c09040395c09?auto=format&fit=crop&w=900&q=80"
+                        alt="Coffee beside an open book">
+                    <div class="interest-content">
+                        <span>02 - QUIET MOMENTS</span>
+                        <h2>Reading &amp; Journaling</h2>
+                        <p>Finding inspiration and getting lost in fiction, documenting my thoughts and making space for reflection
+                            and personal growth.</p>
+                    </div>
+                </article>
+
+                <article class="interest-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1769596717694-dc2a0a55e5d3?auto=format&fit=crop&w=900&q=80"
+                        alt="Chefs preparing pastries">
+                    <div class="interest-content">
+                        <span>03 - CREATIVITY</span>
+                        <h2>Cooking &amp; Baking</h2>
+                        <p>Experimenting with new recipes, preparing flavourful meals and exploring my love for baking and pastries.</p>
+                    </div>
+                </article>
+
+                <article class="interest-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1754257320382-95b43e9f797c?auto=format&fit=crop&w=900&q=80"
+                        alt="Woman practising Pilates">
+                    <div class="interest-content">
+                        <span>04 - WELLBEING</span>
+                        <h2>Movement &amp; Wellbeing</h2>
+                        <p>Enjoying Pilates, dance, fitness while discovering new ways to stay active and maintain balance.</p>
+                    </div>
+                </article>
+
+                <article class="interest-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1777204537772-9c734f4851bf?auto=format&fit=crop&w=900&q=80"
+                        alt="European city architecture">
+                    <div class="interest-content">
+                        <span>05 - EXPLORATION</span>
+                        <h2>Travel &amp; Experiences</h2>
+                        <p>Exploring new destinations, experiencing different cultures and stepping outside my comfort zone through
+                            new adventures.</p>
+                    </div>
+                </article>
+
+                <article class="interest-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1673515334717-da4d85aaf38b?auto=format&fit=crop&w=900&q=80"
+                        alt="Notebook and pen for learning">
+                    <div class="interest-content">
+                        <span>06 - CULTURE</span>
+                        <h2>Languages &amp; Culture</h2>
+                        <p>Learning Portuguese and Spanish, discovering new cultures and enjoying the experience of learning
+                            beyond my surroundings.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="interests-closing">
+                <p class="eyebrow">BEYOND WHAT I LOVE</p>
+                <h2>Curiosity today. Possibilities tomorrow.</h2>
+                <p>Every passion opens a new door, every experience brings a new perspective, and there's always something
+                    more to discover.
+                </p>
+                <a href="goals.html" class="closing-button">Explore My Goals & Ambitions →</a>
+            </section>
+        </main>
+
+        <!--Footer-->
+        <footer>
+            <p>©2026 Christabel Paul. Made with care.</p>
+        </footer>
+
+        <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+
+        <script>
+            const backToTop = document.getElementById("backToTop");
+
+            window.addEventListener("scroll", function() {
+                if (window.scrollY > 300) {
+                    backToTop.style.display = "block";
+                } else {
+                    backToTop.style.display = "none";
+                }
+            });
+            backToTop.addEventListener("click", function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+        </script>
+
+    </body>
+</html>
